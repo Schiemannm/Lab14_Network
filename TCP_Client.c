@@ -50,7 +50,7 @@ int main(int argc, char *argv[])
     {
         amount = 0.0;
 
-        // ---- 1. Account number ----
+        // Account Number
         prompt("Enter account number (or exit): ", input, MAX);
         if (!strcmp(input, "exit"))
         {
@@ -65,7 +65,7 @@ int main(int argc, char *argv[])
         }
         else
         {
-            // ---- 2. Action ----
+            // Action
             prompt("Enter action (withdrawal, deposit, balance, exit): ", action, MAX);
             if (strcmp(action, "withdrawal") && strcmp(action, "deposit") &&
                 strcmp(action, "balance") && strcmp(action, "exit"))
@@ -74,7 +74,7 @@ int main(int argc, char *argv[])
                 continue;
             }
 
-            // ---- 3. Amount (only for deposit and withdrawal) ----
+            // Amount (only for deposit and withdrawal)
             if (!strcmp(action, "withdrawal") || !strcmp(action, "deposit"))
             {
                 prompt("Enter amount: ", input, MAX);
@@ -86,7 +86,7 @@ int main(int argc, char *argv[])
             }
         }
 
-        // ---- 4. Build the request "<account> <action> <amount>" and send it ----
+        // Build the request "<account> <action> <amount>" and send it
         memset(request, 0, MAX);
         snprintf(request, MAX, "%d %.31s %.2f", account, action, amount);
         if (write_full(sock, request, MAX) < 0)
@@ -96,7 +96,7 @@ int main(int argc, char *argv[])
         }
         printf("client wrote: %s\n", request);
 
-        // ---- 5. Wait for the server's reply ----
+        // Wait for the server's reply
         if (read_full(sock, reply, MAX) <= 0)
         {
             printf("server closed the connection\n");

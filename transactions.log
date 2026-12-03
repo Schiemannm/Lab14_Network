@@ -4,3 +4,11 @@
 2026-12-03 08:04:19 | Account 1001 | withdrawal | Amount $    140.00 | Balance $    860.00 | accepted
 2026-12-03 08:04:39 | Account 12 | deposit    | Amount $    219.00 | Balance $  10219.00 | accepted
 2026-12-03 08:04:51 | Account 12 | balance    | Amount $      0.00 | Balance $  10219.00 | accepted
+2026-12-03 13:17:55 | Account 90 | balance    | Amount $      0.00 | Balance $      0.00 | accepted
+2026-12-03 13:18:19 | Account 1 | deposit    | Amount $    900.00 | Balance $    900.00 | accepted
+2026-12-03 13:18:31 | Account 1 | balance    | Amount $      0.00 | Balance $    900.00 | accepted
+2026-12-03 13:18:42 | Account 200 | exit       | Amount $      0.00 | Balance $      0.00 | session ended
+2026-12-03 13:21:20 | Account 1 | deposit    | Amount $    900.00 | Balance $    900.00 | accepted
+2026-12-03 13:21:51 | Account 1 | withdrawal | Amount $    200.00 | Balance $    700.00 | accepted
+2026-12-03 13:21:57 | Account 1 | balance    | Amount $      0.00 | Balance $    700.00 | accepted
+2026-12-03 13:24:10 | Account 1 | withdrawal | Amount $    800.00 | Balance $    700.00 | denied - insufficient funds
