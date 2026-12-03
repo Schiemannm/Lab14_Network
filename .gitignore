@@ -1,0 +1,17 @@
+# Compiled programs
+Server
+Client
+server
+client
+
+# Object files and other build output
+*.o
+*.out
+*.a
+*.so
+
+
+.vscode/
+*.swp
+*~
+.DS_Store
