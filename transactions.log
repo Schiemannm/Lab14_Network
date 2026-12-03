@@ -1,0 +1,6 @@
+2026-12-03 08:03:35 | Account 1001 | deposit    | Amount $   1000.00 | Balance $   1000.00 | accepted
+2026-12-03 08:03:49 | Account 12 | deposit    | Amount $  10000.00 | Balance $  10000.00 | accepted
+2026-12-03 08:03:59 | Account 1000 | withdrawal | Amount $     12.00 | Balance $      0.00 | denied - insufficient funds
+2026-12-03 08:04:19 | Account 1001 | withdrawal | Amount $    140.00 | Balance $    860.00 | accepted
+2026-12-03 08:04:39 | Account 12 | deposit    | Amount $    219.00 | Balance $  10219.00 | accepted
+2026-12-03 08:04:51 | Account 12 | balance    | Amount $      0.00 | Balance $  10219.00 | accepted
